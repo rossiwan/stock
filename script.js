@@ -59,13 +59,13 @@ document.addEventListener('DOMContentLoaded', () => {
                     label: 'ราคาเฉลี่ยต่อหมวดหมู่ (USD)',
                     data: avgPrices,
                     backgroundColor: [
-                        'rgba(255, 99, 132, 0.6)',
-                        'rgba(54, 162, 235, 0.6)',
+                        'rgba(232, 31, 74, 0.6)',
+                        'rgba(94, 181, 238, 0.6)',
                         'rgba(255, 206, 86, 0.6)',
                         'rgba(75, 192, 192, 0.6)'
                     ],
                     borderColor: [
-                        'rgba(255, 99, 132, 1)',
+                        'rgba(183, 114, 128, 1)',
                         'rgba(54, 162, 235, 1)',
                         'rgba(255, 206, 86, 1)',
                         'rgba(75, 192, 192, 1)'
