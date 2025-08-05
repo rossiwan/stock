@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แสดงผลข้อมูลสินค้าจาก API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ข้อมูลสินค้าจาก Store API</h1>
+    </header>
+
+    <main>
+        <section id="product-list">
+            <h2>รายการสินค้า</h2>
+            <div id="product-container"></div>
+        </section>
+
+        <section id="charts">
+            <h2>กราฟแสดงราคาสินค้าตามหมวดหมู่</h2>
+            <canvas id="priceChart"></canvas>
+        </section>
+    </main>
+
+    <footer>
+        <p>จัดทำโดยผู้เรียน</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
